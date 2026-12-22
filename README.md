@@ -1,5 +1,18 @@
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
+## Data demo
+
+Jalankan `php artisan migrate --seed` untuk menyiapkan dataset dan permintaan awal.
+Untuk penggunaan lokal, akun demo menggunakan kata sandi `password`:
+
+| Peran | Email |
+| --- | --- |
+| Admin | `admin@example.com` |
+| Pemohon 1 | `pemohon1@example.com` |
+| Pemohon 2 | `pemohon2@example.com` |
+
+Ganti atau hapus akun demo sebelum aplikasi digunakan di lingkungan publik.
+
 <p align="center">
 <a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
